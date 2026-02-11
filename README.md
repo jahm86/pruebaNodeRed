@@ -10,9 +10,9 @@ Breve descripción de tu proyecto Node-RED. Explica qué hace este conjunto de f
 ## 🚀 Instalación
 
 ### Prerrequisitos
-- Node.js 14.x o superior
-- npm 6.x o superior
-- Node-RED 2.x
+- Node.js 22.x o superior
+- npm 10.x o superior
+- Node-RED 4.x
 
 ### Pasos
 

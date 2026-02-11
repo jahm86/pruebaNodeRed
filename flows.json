@@ -1,0 +1,699 @@
+[
+    {
+        "id": "e42ef88bea64e0f4",
+        "type": "tab",
+        "label": "MQTT",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "0b44d772f01d8e7b",
+        "type": "tab",
+        "label": "IO",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ba174dd111a207b0",
+        "type": "group",
+        "z": "e42ef88bea64e0f4",
+        "name": "Datos de Prueba para Transmisión",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "086adca3a9baa1f8",
+            "e5486ea62cd8f037",
+            "0b63db0d9902abca",
+            "54902b4448fb3cd7",
+            "0c6e62977084216e",
+            "c851238567086f2e",
+            "4e2ed4a8f44b4d55",
+            "9b5e97d73065644e",
+            "5defa5cf53586043",
+            "42f4f0b4800c7529",
+            "a64506d4361d570d",
+            "ddf516bc638521ef"
+        ],
+        "x": 14,
+        "y": 19,
+        "w": 262,
+        "h": 482
+    },
+    {
+        "id": "6672b99892ebab32",
+        "type": "group",
+        "z": "e42ef88bea64e0f4",
+        "name": "Broker",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "5fe58a8c2d3a8cf5",
+            "4a07984a55049b31",
+            "48e9e27a6659b4a5"
+        ],
+        "x": 314,
+        "y": 19,
+        "w": 532,
+        "h": 142
+    },
+    {
+        "id": "b8b5e48654e50c30",
+        "type": "group",
+        "z": "e42ef88bea64e0f4",
+        "name": "Transmisor",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "9374a1b9bd1e33be",
+            "e0023bf21a7ea230"
+        ],
+        "x": 324,
+        "y": 179,
+        "w": 282,
+        "h": 82
+    },
+    {
+        "id": "bf34e261e3e2950d",
+        "type": "group",
+        "z": "e42ef88bea64e0f4",
+        "name": "Receptor",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "93b442f8242385f8",
+            "4d959a937b95fe17",
+            "683cd84a01c255e2"
+        ],
+        "x": 314,
+        "y": 279,
+        "w": 472,
+        "h": 122
+    },
+    {
+        "id": "4be9ae3f23692803",
+        "type": "group",
+        "z": "e42ef88bea64e0f4",
+        "name": "Estado Conexión",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "bf5205223d5cc6bb",
+            "e90dcd2d37cab506"
+        ],
+        "x": 314,
+        "y": 419,
+        "w": 432,
+        "h": 82
+    },
+    {
+        "id": "a64506d4361d570d",
+        "type": "junction",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "x": 240,
+        "y": 100,
+        "wires": [
+            [
+                "42f4f0b4800c7529"
+            ]
+        ]
+    },
+    {
+        "id": "ddf516bc638521ef",
+        "type": "junction",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "x": 240,
+        "y": 380,
+        "wires": [
+            [
+                "42f4f0b4800c7529"
+            ]
+        ]
+    },
+    {
+        "id": "4ba54ae38f4713e3",
+        "type": "mqtt-broker",
+        "d": true,
+        "name": "aedes",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "dc6a0dca-67b5-4d42-894f-cdb19fd382a1",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "7ea245921f5eb350",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "HiveMQ.crt",
+        "servername": "",
+        "verifyservercert": true,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "8f726e0838101def",
+        "type": "mqtt-broker",
+        "name": "hivemq",
+        "broker": "ee9606f5b3084f75b367d83bbae40420.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "7ea245921f5eb350",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "086adca3a9baa1f8",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "source",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"source\":\"Goodrive20#1\",\"cmd\":\"read\"}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 60,
+        "wires": [
+            [
+                "a64506d4361d570d"
+            ]
+        ]
+    },
+    {
+        "id": "e5486ea62cd8f037",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "LoopRefresh",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"cmd\":\"read\"}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "a64506d4361d570d"
+            ]
+        ]
+    },
+    {
+        "id": "0b63db0d9902abca",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"source\":\"ESP32-I/O\",\"node\":\"li1\",\"cmd\":\"write\",\"value\":true}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 160,
+        "wires": [
+            [
+                "a64506d4361d570d"
+            ]
+        ]
+    },
+    {
+        "id": "54902b4448fb3cd7",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "OFF",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"source\":\"ESP32-I/O\",\"node\":\"li1\",\"cmd\":\"write\",\"value\":false}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 200,
+        "wires": [
+            [
+                "a64506d4361d570d"
+            ]
+        ]
+    },
+    {
+        "id": "0c6e62977084216e",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "PWM",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"source\":\"ESP32-I/O\",\"node\":\"vva\",\"cmd\":\"write\",\"value\":50}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 260,
+        "wires": [
+            [
+                "42f4f0b4800c7529"
+            ]
+        ]
+    },
+    {
+        "id": "c851238567086f2e",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "REGS",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"sources\":[{\"name\":\"Goodrive20#1\",\"nodes\":[{\"name\":\"OpFreq\",\"cmd\":\"read\"},{\"name\":\"SetFreq\",\"cmd\":\"write\",\"value\":60},{\"name\":\"VBus\",\"cmd\":\"write\",\"value\":120}]}],\"cmd\":\"read\"}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 320,
+        "wires": [
+            [
+                "ddf516bc638521ef"
+            ]
+        ]
+    },
+    {
+        "id": "4e2ed4a8f44b4d55",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "REGS2",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"sources\":[{\"name\":\"Goodrive20#1\",\"nodes\":[{\"name\":\"SetFreq\",\"cmd\":\"write\",\"value\":75},{\"name\":\"ComCtrlCmd\",\"cmd\":\"write\",\"value\":6},{\"name\":\"ComSetFreq\",\"cmd\":\"write\",\"value\":415.5},{\"name\":\"VBus\",\"cmd\":\"write\",\"value\":420.27},{\"name\":\"OpFreq\",\"cmd\":\"write\",\"value\":60.21},{\"name\":\"PIDRefRange\",\"cmd\":\"write\",\"value\":91}]}]}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 360,
+        "wires": [
+            [
+                "ddf516bc638521ef"
+            ]
+        ]
+    },
+    {
+        "id": "9b5e97d73065644e",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "NoObj",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "[1500,2050,3005]",
+        "payloadType": "json",
+        "x": 110,
+        "y": 420,
+        "wires": [
+            [
+                "ddf516bc638521ef"
+            ]
+        ]
+    },
+    {
+        "id": "5defa5cf53586043",
+        "type": "inject",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "BadFmt",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "asdf",
+        "payloadType": "str",
+        "x": 110,
+        "y": 460,
+        "wires": [
+            [
+                "ddf516bc638521ef"
+            ]
+        ]
+    },
+    {
+        "id": "42f4f0b4800c7529",
+        "type": "link out",
+        "z": "e42ef88bea64e0f4",
+        "g": "ba174dd111a207b0",
+        "name": "Entrada Transmisor",
+        "mode": "link",
+        "links": [],
+        "x": 235,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "5fe58a8c2d3a8cf5",
+        "type": "aedes broker",
+        "z": "e42ef88bea64e0f4",
+        "g": "6672b99892ebab32",
+        "name": "",
+        "mqtt_port": 1883,
+        "mqtt_ws_bind": "port",
+        "mqtt_ws_port": "",
+        "mqtt_ws_path": "",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "persistence_bind": "memory",
+        "dburl": "",
+        "usetls": false,
+        "x": 430,
+        "y": 100,
+        "wires": [
+            [
+                "4a07984a55049b31"
+            ],
+            [
+                "48e9e27a6659b4a5"
+            ]
+        ]
+    },
+    {
+        "id": "4a07984a55049b31",
+        "type": "debug",
+        "z": "e42ef88bea64e0f4",
+        "g": "6672b99892ebab32",
+        "name": "Broker Status Event",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "48e9e27a6659b4a5",
+        "type": "debug",
+        "z": "e42ef88bea64e0f4",
+        "g": "6672b99892ebab32",
+        "name": "Broker Publish Event",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "9374a1b9bd1e33be",
+        "type": "mqtt out",
+        "z": "e42ef88bea64e0f4",
+        "g": "b8b5e48654e50c30",
+        "name": "Transmisor MQTT",
+        "topic": "DEV-2810a2a5-28c3-4ba1-b6f9-abe2e3f0aadf/in",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "8f726e0838101def",
+        "x": 490,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "e0023bf21a7ea230",
+        "type": "link in",
+        "z": "e42ef88bea64e0f4",
+        "g": "b8b5e48654e50c30",
+        "name": "Entrada Transmisor",
+        "links": [],
+        "x": 365,
+        "y": 220,
+        "wires": [
+            [
+                "9374a1b9bd1e33be"
+            ]
+        ]
+    },
+    {
+        "id": "93b442f8242385f8",
+        "type": "mqtt in",
+        "z": "e42ef88bea64e0f4",
+        "g": "bf34e261e3e2950d",
+        "name": "Receptor MQTT",
+        "topic": "DEV-2810a2a5-28c3-4ba1-b6f9-abe2e3f0aadf/out",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "8f726e0838101def",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 420,
+        "y": 340,
+        "wires": [
+            [
+                "4d959a937b95fe17",
+                "683cd84a01c255e2"
+            ]
+        ]
+    },
+    {
+        "id": "4d959a937b95fe17",
+        "type": "debug",
+        "z": "e42ef88bea64e0f4",
+        "g": "bf34e261e3e2950d",
+        "name": "Depurar Receptor",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 650,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "683cd84a01c255e2",
+        "type": "link out",
+        "z": "e42ef88bea64e0f4",
+        "g": "bf34e261e3e2950d",
+        "name": "Salida Receptor",
+        "mode": "link",
+        "links": [],
+        "x": 625,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "bf5205223d5cc6bb",
+        "type": "status",
+        "z": "e42ef88bea64e0f4",
+        "g": "4be9ae3f23692803",
+        "name": "Estado Conn MQTT",
+        "scope": [
+            "9374a1b9bd1e33be"
+        ],
+        "x": 430,
+        "y": 460,
+        "wires": [
+            [
+                "e90dcd2d37cab506"
+            ]
+        ]
+    },
+    {
+        "id": "e90dcd2d37cab506",
+        "type": "debug",
+        "z": "e42ef88bea64e0f4",
+        "g": "4be9ae3f23692803",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "status.fill",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 620,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "620262910319f69e",
+        "type": "comment",
+        "z": "e42ef88bea64e0f4",
+        "name": "Cómo cambiar Broker",
+        "info": " 1. Hacer doble clic sobre el nodo \"Transmisor MQTT\" (para abrir su ventana de propiedades).\n 2. En la propiedad \"Server\" elige el broker deseado, ya sea \"aedes\" ó \"hivemq\". hacer clic en \"Done\".\n 3. Hacer doble clic sobre el nodo \"Receptor MQTT\".\n 4. Repetir el paso 2, seleccionando el mismo broker de dicho paso.\n\n Notas: \n 1. Previamente debe desabilitar el broker no seleccionado haciendo clic en el botón de edición al lado de la propiedad \"Server\". De allí se va a la parte inferior izquierda y hace clic en \"Enabled\" y luego en \"Done\".\n 2. Repetir la nota 1 para el broker a seleccionar, pero habilitando al mismo.",
+        "x": 740,
+        "y": 220,
+        "wires": []
+    }
+]
