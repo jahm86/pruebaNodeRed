@@ -1,11 +1,11 @@
 # Prueba Proyecto Node-RED
 
 [![Node-RED](https://img.shields.io/badge/Node--RED-2.x-red)](https://nodered.org/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 ## 📋 Descripción
 
-Breve descripción de tu proyecto Node-RED. Explica qué hace este conjunto de flujos y para qué sirve.
+Interfaz de prueba para comunicación con Router basado en ESP32
 
 ## 🚀 Instalación
 
@@ -24,30 +24,55 @@ cd tu-proyecto
 
 2. Instala las dependencias:
 ```bash
-npm install
+cd ~/.node-red
+npm install @flowfuse/node-red-dashboard
+npm install node-red-contrib-influxdb
+npm install node-red-contrib-aedes
+npm install node-red-contrib-cpu
+npm install node-red-contrib-os
+npm install node-red-contrib-hourglass
 ```
 
 3. Inicia Node-RED:
 ```bash
-npm start
+node-red
 ```
 
 4. Accede a Node-RED en `http://localhost:1880`
 
 ## 📦 Dependencias principales
 
-- `node-red-dashboard` - Para interfaces de usuario
-- `node-red-contrib-*` - Lista tus nodos personalizados aquí
+- `@flowfuse/node-red-dashboard` - Para interfaces de usuario
+- `node-red-contrib-aedes` - Broker MQTT que corre con Node-RED
+- `node-red-contrib-influxdb` - Nodos de puente con base de datos InfluxDB
+- `node-red-contrib-cpu` - Características de CPU y % de uso
+- `node-red-contrib-os` - Características del sistema operativo
+- `node-red-contrib-hourglass` - Medir tiempo a partir de eventos
 
 ## 🎯 Flujos incluidos
 
-### [Nombre del flujo 1]
-- **Descripción**: Breve explicación
+### [MQTT]
+- **Descripción**: Administra el protocolo MQTT y sus estados
 - **Nodos destacados**: Lista de nodos principales
 - **Uso**: Cómo utilizarlo
 
-### [Nombre del flujo 2]
-- **Descripción**: Breve explicación
+### [IO]
+- **Descripción**: Procesamiento de I/O del router
+- **Nodos destacados**: Lista de nodos principales
+- **Uso**: Cómo utilizarlo
+
+### [MODBUS]
+- **Descripción**: Procesamiento MODBUS del router
+- **Nodos destacados**: Lista de nodos principales
+- **Uso**: Cómo utilizarlo
+
+### [CANBUS]
+- **Descripción**: Procesamiento CANBUS del router
+- **Nodos destacados**: Lista de nodos principales
+- **Uso**: Cómo utilizarlo
+
+### [SISTEMA]
+- **Descripción**: Estado general del sistema
 - **Nodos destacados**: Lista de nodos principales
 - **Uso**: Cómo utilizarlo
 

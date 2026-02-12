@@ -6,6 +6,9 @@
     "dependencies": {
         "@flowfuse/node-red-dashboard": "~1.30.2",
         "node-red-contrib-aedes": "~0.15.0",
-        "node-red-contrib-influxdb": "~0.7.0"
+        "node-red-contrib-cpu": "~0.0.4",
+        "node-red-contrib-hourglass": "~1.5.0",
+        "node-red-contrib-influxdb": "~0.7.0",
+        "node-red-contrib-os": "~0.2.1"
     }
 }
